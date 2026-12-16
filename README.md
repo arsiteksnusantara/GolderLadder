@@ -1,5 +1,3 @@
-
-
 **THE GOLDEN LADDER** is a high-stakes trivia quiz game that challenges your knowledge, strategy, and composure against an adaptive countdown timer.
 
 <img width="952" height="504" alt="image" src="https://github.com/user-attachments/assets/a4e470b8-6b99-4437-b9b4-e771f6382f7f" />
