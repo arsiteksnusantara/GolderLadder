@@ -1,0 +1,313 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Win32_Release"/>
+    <Units>
+      <Unit>
+        <Filename Value="GoldenLadder.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <TopLine Value="25"/>
+        <CursorPos Y="51"/>
+        <UsageCount Value="24"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\core\uGameTypes.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="-1"/>
+        <UsageCount Value="24"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\core\uGameEngine.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="-1"/>
+        <UsageCount Value="24"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\core\uLifelineManager.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="-1"/>
+        <UsageCount Value="24"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\core\uScoreManager.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="-1"/>
+        <UsageCount Value="24"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\data\uDatabaseManager.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="-1"/>
+        <UsageCount Value="24"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\data\uQuestionRepo.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="2"/>
+        <TopLine Value="1402"/>
+        <CursorPos X="5" Y="1432"/>
+        <UsageCount Value="24"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\data\uHistoryRepo.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="-1"/>
+        <UsageCount Value="24"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\services\bass.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="-1"/>
+        <UsageCount Value="24"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\services\uAudioManager.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="8"/>
+        <TopLine Value="176"/>
+        <CursorPos X="41" Y="198"/>
+        <UsageCount Value="24"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\services\uGeminiService.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="-1"/>
+        <UsageCount Value="24"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\services\uLocalization.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="3"/>
+        <TopLine Value="228"/>
+        <CursorPos X="5" Y="255"/>
+        <UsageCount Value="24"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\services\uSecurity.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="1"/>
+        <TopLine Value="160"/>
+        <CursorPos X="5" Y="187"/>
+        <UsageCount Value="24"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\ui\uMainForm.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="MainForm"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <IsVisibleTab Value="True"/>
+        <EditorIndex Value="6"/>
+        <TopLine Value="360"/>
+        <CursorPos X="22" Y="373"/>
+        <UsageCount Value="24"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\ui\uGameRenderer.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="5"/>
+        <TopLine Value="1491"/>
+        <CursorPos X="5" Y="1518"/>
+        <UsageCount Value="24"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\ui\uUIElements.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="4"/>
+        <TopLine Value="1619"/>
+        <CursorPos X="5" Y="1646"/>
+        <UsageCount Value="24"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\ui\uAnimationEngine.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="-1"/>
+        <UsageCount Value="24"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\ui\uSettingsForm.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="SettingsForm"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <EditorIndex Value="10"/>
+        <TopLine Value="110"/>
+        <CursorPos X="3" Y="112"/>
+        <UsageCount Value="24"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\ui\uEditorForm.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="EditorForm"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <EditorIndex Value="11"/>
+        <TopLine Value="871"/>
+        <CursorPos X="75" Y="884"/>
+        <UsageCount Value="24"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\ui\unitabout.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="FormAbout"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="UnitAbout"/>
+        <EditorIndex Value="7"/>
+        <UsageCount Value="21"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\ui\uMainForm.lfm"/>
+        <EditorIndex Value="9"/>
+        <TopLine Value="17"/>
+        <CursorPos X="4" Y="44"/>
+        <UsageCount Value="11"/>
+        <Loaded Value="True"/>
+        <DefaultSyntaxHighlighter Value="LFM"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="29">
+      <Position>
+        <Filename Value="src\data\uQuestionRepo.pas"/>
+        <Caret Line="1339" Column="89" TopLine="1313"/>
+      </Position>
+      <Position>
+        <Filename Value="src\data\uQuestionRepo.pas"/>
+        <Caret Line="1361" Column="5" TopLine="1324"/>
+      </Position>
+      <Position>
+        <Filename Value="src\services\uLocalization.pas"/>
+        <Caret Line="95" Column="59" TopLine="76"/>
+      </Position>
+      <Position>
+        <Filename Value="src\services\uLocalization.pas"/>
+        <Caret Line="247" Column="85" TopLine="230"/>
+      </Position>
+      <Position>
+        <Filename Value="src\services\uLocalization.pas"/>
+        <Caret Line="256" Column="5" TopLine="229"/>
+      </Position>
+      <Position>
+        <Filename Value="src\services\uLocalization.pas"/>
+        <Caret Line="94" Column="87" TopLine="76"/>
+      </Position>
+      <Position>
+        <Filename Value="src\services\uLocalization.pas"/>
+        <Caret Line="255" Column="5" TopLine="228"/>
+      </Position>
+      <Position>
+        <Filename Value="src\ui\uUIElements.pas"/>
+        <Caret Line="860" Column="67" TopLine="851"/>
+      </Position>
+      <Position>
+        <Filename Value="src\ui\uUIElements.pas"/>
+        <Caret Line="1640" Column="75" TopLine="1625"/>
+      </Position>
+      <Position>
+        <Filename Value="src\ui\uUIElements.pas"/>
+        <Caret Line="1646" Column="5" TopLine="1619"/>
+      </Position>
+      <Position>
+        <Filename Value="src\ui\uGameRenderer.pas"/>
+        <Caret Line="490" Column="72" TopLine="484"/>
+      </Position>
+      <Position>
+        <Filename Value="src\ui\uGameRenderer.pas"/>
+        <Caret Line="1505" Column="62" TopLine="1491"/>
+      </Position>
+      <Position>
+        <Filename Value="src\ui\uGameRenderer.pas"/>
+        <Caret Line="1508" Column="5" TopLine="1481"/>
+      </Position>
+      <Position>
+        <Filename Value="src\ui\uMainForm.pas"/>
+        <Caret Line="20" Column="3" TopLine="7"/>
+      </Position>
+      <Position>
+        <Filename Value="src\ui\uEditorForm.pas"/>
+        <Caret Line="860" Column="67" TopLine="855"/>
+      </Position>
+      <Position>
+        <Filename Value="src\ui\uEditorForm.pas"/>
+        <Caret Line="995" TopLine="969"/>
+      </Position>
+      <Position>
+        <Filename Value="src\ui\uEditorForm.pas"/>
+        <Caret Line="882" Column="12" TopLine="882"/>
+      </Position>
+      <Position>
+        <Filename Value="src\ui\uMainForm.pas"/>
+        <Caret Line="15" Column="36" TopLine="7"/>
+      </Position>
+      <Position>
+        <Filename Value="src\ui\uMainForm.pas"/>
+        <Caret Line="965" Column="5" TopLine="937"/>
+      </Position>
+      <Position>
+        <Filename Value="src\ui\uGameRenderer.pas"/>
+        <Caret Line="1484" Column="44" TopLine="1482"/>
+      </Position>
+      <Position>
+        <Filename Value="src\ui\uMainForm.lfm"/>
+        <Caret Line="18" Column="45"/>
+      </Position>
+      <Position>
+        <Filename Value="src\ui\uMainForm.pas"/>
+        <Caret Line="323" Column="20" TopLine="320"/>
+      </Position>
+      <Position>
+        <Filename Value="src\ui\uMainForm.pas"/>
+        <Caret Line="965" Column="5" TopLine="939"/>
+      </Position>
+      <Position>
+        <Filename Value="src\ui\uMainForm.pas"/>
+        <Caret Line="965" Column="5" TopLine="939"/>
+      </Position>
+      <Position>
+        <Filename Value="src\ui\uMainForm.pas"/>
+        <Caret Line="331" Column="27" TopLine="311"/>
+      </Position>
+      <Position>
+        <Filename Value="src\data\uQuestionRepo.pas"/>
+        <Caret Line="1329" Column="59" TopLine="1325"/>
+      </Position>
+      <Position>
+        <Filename Value="src\ui\uMainForm.pas"/>
+        <Caret Line="331" Column="27" TopLine="312"/>
+      </Position>
+      <Position>
+        <Filename Value="src\ui\uMainForm.pas"/>
+        <Caret Line="340" Column="27" TopLine="321"/>
+      </Position>
+      <Position>
+        <Filename Value="src\ui\uMainForm.pas"/>
+        <Caret Line="32" Column="13" TopLine="13"/>
+      </Position>
+      <Position>
+        <Filename Value="src\ui\uMainForm.pas"/>
+        <Caret Line="368" Column="18" TopLine="365"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>
