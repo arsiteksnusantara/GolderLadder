@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "lang_code": "id",
+    "lang_name": "Bahasa Indonesia",
+    "currency_symbol": "Rp"
+  },
+  "app": {
+    "window_title": "THE GOLDEN LADDER - 10 Levels to the Grand Prize",
+    "title": "THE GOLDEN LADDER",
+    "tagline": "10 Levels to the Grand Prize",
+    "subtitle": "EDISI LAZARUS / FREE PASCAL"
+  },
+  "menu": {
+    "play_classic": "MAIN TANGGA KLASIK (10 SOAL)",
+    "play_marathon": "MODE MARATON (100 SOAL)",
+    "play_custom_ai": "TOPIK KUSTOM INSTAN (GEMINI AI)",
+    "question_editor": "EDITOR BANK SOAL",
+    "leaderboard": "PAPAN PERINGKAT",
+    "settings": "PENGATURAN",
+    "exit": "KELUAR",
+    "enter_custom_topic": "Masukkan Topik Kuis Kustom (misal: Astronomi, Sejarah Dunia):"
+  },
+  "hud": {
+    "level_header": "LEVEL %d • %s • %s",
+    "adaptive_timer": "TIMER ADAPTIF",
+    "timer_sub": "Level %d: maks %dd",
+    "current_level": "LEVEL SEKARANG",
+    "safe_haven": "TITIK AMAN (SAFE HAVEN)",
+    "mode_classic": "MODE: CLASSIC LADDER",
+    "mode_marathon": "MODE: MARATON 100",
+    "mode_custom": "MODE: TOPIK AI",
+    "question_counter": "SOAL %d / %d",
+    "walk_away": "WALK AWAY (AMBIL %s)",
+    "fact_card": "KARTU FAKTA: PENJELASAN"
+  },
+  "lifelines": {
+    "ask_audience": "TANYA PENONTON",
+    "phone_friend": "TELEPON TEMAN",
+    "phone_friend_sub": "(GEMINI AI)",
+    "switch_question": "GANTI SOAL",
+    "active_phone_title": "LIFELINE AKTIF: TELEPON TEMAN (GEMINI AI)",
+    "active_audience_title": "TANYA PENONTON (REMOTE POLL)",
+    "connecting_ai": "Menghubungi teman via Gemini AI...",
+    "confidence_label": "Keyakinan: %d%%",
+    "tone_label": "Tone: %s",
+    "tone_confident": "Yakin Benar",
+    "tone_hesitant": "Ragu-Ragu Benar",
+    "tone_wrong": "Tebakan Kurang Yakin"
+  },
+  "result": {
+    "victory_title": "SELAMAT! ANDA MENAKLUKKAN THE GOLDEN LADDER!",
+    "walk_away_title": "ANDA MEMILIH WALK AWAY!",
+    "time_up_title": "WAKTU HABIS!",
+    "game_over_title": "PERMAINAN BERAKHIR",
+    "highest_level": "Level Tertinggi Dicapai: %d",
+    "next_question": "SOAL BERIKUTNYA",
+    "play_again": "MAIN LAGI",
+    "back_to_menu": "KEMBALI KE MENU"
+  },
+  "dialogs": {
+    "confirm_walk_away": "Apakah Anda yakin ingin berhenti dan membawa pulang %s?",
+    "confirm_exit": "Keluar dari permainan sekarang?",
+    "no_questions_error": "Soal untuk level ini belum tersedia. Tambahkan soal di Editor.",
+    "ai_generating": "Gemini AI sedang menyusun 10 soal berjenjang...",
+    "ai_error": "Gagal terhubung ke Gemini API. Beralih ke mode cadangan offline."
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "lang_code": "en",
+    "lang_name": "English",
+    "currency_symbol": "Rp"
+  },
+  "app": {
+    "window_title": "THE GOLDEN LADDER - 10 Levels to the Grand Prize",
+    "title": "THE GOLDEN LADDER",
+    "tagline": "10 Levels to the Grand Prize",
+    "subtitle": "LAZARUS / FREE PASCAL EDITION"
+  },
+  "menu": {
+    "play_classic": "PLAY CLASSIC LADDER (10 QUESTIONS)",
+    "play_marathon": "MARATHON MODE (100 QUESTIONS)",
+    "play_custom_ai": "INSTANT CUSTOM TOPIC (GEMINI AI)",
+    "question_editor": "QUESTION BANK EDITOR",
+    "leaderboard": "LEADERBOARD",
+    "settings": "SETTINGS",
+    "exit": "EXIT",
+    "enter_custom_topic": "Enter Custom Quiz Topic (e.g., Astronomy, World History):"
+  },
+  "hud": {
+    "level_header": "LEVEL %d • %s • %s",
+    "adaptive_timer": "ADAPTIVE TIMER",
+    "timer_sub": "Level %d: %ds max",
+    "current_level": "CURRENT LEVEL",
+    "safe_haven": "SAFE HAVEN",
+    "mode_classic": "MODE: CLASSIC LADDER",
+    "mode_marathon": "MODE: MARATHON 100",
+    "mode_custom": "MODE: AI TOPIC",
+    "question_counter": "QUESTION %d / %d",
+    "walk_away": "WALK AWAY (TAKE %s)",
+    "fact_card": "FACT CARD: EXPLANATION"
+  },
+  "lifelines": {
+    "ask_audience": "ASK AUDIENCE",
+    "phone_friend": "PHONE A FRIEND",
+    "phone_friend_sub": "(GEMINI AI)",
+    "switch_question": "SWITCH QUESTION",
+    "active_phone_title": "LIFELINE ACTIVE: PHONE A FRIEND (GEMINI AI)",
+    "active_audience_title": "ASK THE AUDIENCE (REMOTE POLL)",
+    "connecting_ai": "Calling friend via Gemini AI...",
+    "confidence_label": "Confidence: %d%%",
+    "tone_label": "Tone: %s",
+    "tone_confident": "Confident Correct",
+    "tone_hesitant": "Hesitant Correct",
+    "tone_wrong": "Uncertain Guess"
+  },
+  "result": {
+    "victory_title": "CONGRATULATIONS! YOU CONQUERED THE GOLDEN LADDER!",
+    "walk_away_title": "YOU WALKED AWAY!",
+    "time_up_title": "TIME IS UP!",
+    "game_over_title": "GAME OVER",
+    "highest_level": "Highest Level Reached: %d",
+    "next_question": "NEXT QUESTION",
+    "play_again": "PLAY AGAIN",
+    "back_to_menu": "BACK TO MENU"
+  },
+  "dialogs": {
+    "confirm_walk_away": "Are you sure you want to walk away and take %s?",
+    "confirm_exit": "Exit the game now?",
+    "no_questions_error": "No questions available for this level. Please add questions in the Editor.",
+    "ai_generating": "Gemini AI is generating 10 leveled questions...",
+    "ai_error": "Failed to connect to Gemini API. Switching to offline fallback mode."
+  }
+}

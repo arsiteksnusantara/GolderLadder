@@ -1,0 +1,535 @@
+{
+  "pack_info": {
+    "schema_version": "1.0",
+    "pack_id": "pack-mvp-core-01",
+    "pack_name": "Starter General Knowledge Pack",
+    "author": "Millionaire FPC Team",
+    "description": "Default bilingual seed pack containing 20 calibrated questions across Levels 1 to 10.",
+    "exported_at": "2026-12-15T21:00:00Z",
+    "languages": ["id", "en"],
+    "question_count": 20
+  },
+  "questions": [
+    {
+      "uuid": "11111111-1111-4111-8111-000000000001",
+      "level": 1,
+      "category": "General",
+      "correct_option": "B",
+      "source": "MANUAL",
+      "is_active": true,
+      "translations": {
+        "id": {
+          "question_text": "Apa nama satelit alami yang mengorbit planet Bumi?",
+          "option_a": "Phobos",
+          "option_b": "Bulan",
+          "option_c": "Titan",
+          "option_d": "Europa",
+          "explanation": "Bulan adalah satu-satunya satelit alami Bumi dan merupakan satelit terbesar kelima di Tata Surya."
+        },
+        "en": {
+          "question_text": "What is the name of the natural satellite that orbits Earth?",
+          "option_a": "Phobos",
+          "option_b": "The Moon",
+          "option_c": "Titan",
+          "option_d": "Europa",
+          "explanation": "The Moon is Earth's sole natural satellite and the fifth-largest moon in the Solar System."
+        }
+      }
+    },
+    {
+      "uuid": "11111111-1111-4111-8111-000000000002",
+      "level": 1,
+      "category": "Geography",
+      "correct_option": "A",
+      "source": "MANUAL",
+      "is_active": true,
+      "translations": {
+        "id": {
+          "question_text": "Kota manakah yang menjadi ibu kota negara Jepang?",
+          "option_a": "Tokyo",
+          "option_b": "Osaka",
+          "option_c": "Kyoto",
+          "option_d": "Seoul",
+          "explanation": "Tokyo menjadi ibu kota Jepang secara de facto sejak tahun 1868 menggantikan Kyoto."
+        },
+        "en": {
+          "question_text": "Which city serves as the capital of Japan?",
+          "option_a": "Tokyo",
+          "option_b": "Osaka",
+          "option_c": "Kyoto",
+          "option_d": "Seoul",
+          "explanation": "Tokyo became the capital of Japan in 1868, succeeding the former imperial capital of Kyoto."
+        }
+      }
+    },
+    {
+      "uuid": "11111111-1111-4111-8111-000000000003",
+      "level": 2,
+      "category": "Science",
+      "correct_option": "C",
+      "source": "MANUAL",
+      "is_active": true,
+      "translations": {
+        "id": {
+          "question_text": "Gas utama apakah yang diserap tumbuhan dari udara untuk proses fotosintesis?",
+          "option_a": "Oksigen",
+          "option_b": "Nitrogen",
+          "option_c": "Karbon dioksida",
+          "option_d": "Hidrogen",
+          "explanation": "Tumbuhan menyerap karbon dioksida dan air lalu mengubahnya menjadi glukosa dan oksigen dengan bantuan cahaya matahari."
+        },
+        "en": {
+          "question_text": "Which primary gas do plants absorb from the air for photosynthesis?",
+          "option_a": "Oxygen",
+          "option_b": "Nitrogen",
+          "option_c": "Carbon dioxide",
+          "option_d": "Hydrogen",
+          "explanation": "Plants absorb carbon dioxide and water, converting them into glucose and oxygen using sunlight."
+        }
+      }
+    },
+    {
+      "uuid": "11111111-1111-4111-8111-000000000004",
+      "level": 2,
+      "category": "Culture",
+      "correct_option": "D",
+      "source": "MANUAL",
+      "is_active": true,
+      "translations": {
+        "id": {
+          "question_text": "Berapa jumlah senar pada gitar akustik standar?",
+          "option_a": "4",
+          "option_b": "5",
+          "option_c": "7",
+          "option_d": "6",
+          "explanation": "Gitar standar memiliki 6 senar yang umumnya disetem pada nada E-A-D-G-B-E."
+        },
+        "en": {
+          "question_text": "How many strings does a standard acoustic guitar have?",
+          "option_a": "4",
+          "option_b": "5",
+          "option_c": "7",
+          "option_d": "6",
+          "explanation": "A standard guitar features 6 strings typically tuned to E-A-D-G-B-E."
+        }
+      }
+    },
+    {
+      "uuid": "11111111-1111-4111-8111-000000000005",
+      "level": 3,
+      "category": "Geography",
+      "correct_option": "B",
+      "source": "MANUAL",
+      "is_active": true,
+      "translations": {
+        "id": {
+          "question_text": "Sungai manakah yang secara tradisional diakui sebagai sungai terpanjang di dunia?",
+          "option_a": "Sungai Amazon",
+          "option_b": "Sungai Nil",
+          "option_c": "Sungai Yangtze",
+          "option_d": "Sungai Mississippi",
+          "explanation": "Sungai Nil di Afrika memiliki panjang sekitar 6.650 km dan bermuara di Laut Mediterania."
+        },
+        "en": {
+          "question_text": "Which river is traditionally recognized as the longest river in the world?",
+          "option_a": "Amazon River",
+          "option_b": "Nile River",
+          "option_c": "Yangtze River",
+          "option_d": "Mississippi River",
+          "explanation": "The Nile River in Africa stretches approximately 6,650 km northward into the Mediterranean Sea."
+        }
+      }
+    },
+    {
+      "uuid": "11111111-1111-4111-8111-000000000006",
+      "level": 3,
+      "category": "Technology",
+      "correct_option": "A",
+      "source": "MANUAL",
+      "is_active": true,
+      "translations": {
+        "id": {
+          "question_text": "Apa kepanjangan dari singkatan 'HTTP' dalam alamat situs web?",
+          "option_a": "HyperText Transfer Protocol",
+          "option_b": "High Transmission Text Process",
+          "option_c": "Hyperlink Terminal Transfer Program",
+          "option_d": "Host Text Transport Protocol",
+          "explanation": "HTTP adalah protokol lapisan aplikasi yang menjadi fondasi komunikasi data di World Wide Web."
+        },
+        "en": {
+          "question_text": "What does the abbreviation 'HTTP' stand for in web addresses?",
+          "option_a": "HyperText Transfer Protocol",
+          "option_b": "High Transmission Text Process",
+          "option_c": "Hyperlink Terminal Transfer Program",
+          "option_d": "Host Text Transport Protocol",
+          "explanation": "HTTP is the foundational application-layer protocol for transmitting hypermedia documents on the World Wide Web."
+        }
+      }
+    },
+    {
+      "uuid": "11111111-1111-4111-8111-000000000007",
+      "level": 4,
+      "category": "History",
+      "correct_option": "C",
+      "source": "MANUAL",
+      "is_active": true,
+      "translations": {
+        "id": {
+          "question_text": "Pada tahun berapakah Tembok Berlin diruntuhkan?",
+          "option_a": "1985",
+          "option_b": "1987",
+          "option_c": "1989",
+          "option_d": "1991",
+          "explanation": "Tembok Berlin mulai diruntuhkan pada 9 November 1989, menandai berakhirnya era Perang Dingin di Eropa."
+        },
+        "en": {
+          "question_text": "In which year did the Berlin Wall fall?",
+          "option_a": "1985",
+          "option_b": "1987",
+          "option_c": "1989",
+          "option_d": "1991",
+          "explanation": "The Berlin Wall fell on November 9, 1989, paving the way for German reunification in 1990."
+        }
+      }
+    },
+    {
+      "uuid": "11111111-1111-4111-8111-000000000008",
+      "level": 4,
+      "category": "Science",
+      "correct_option": "D",
+      "source": "MANUAL",
+      "is_active": true,
+      "translations": {
+        "id": {
+          "question_text": "Organ terbesar pada tubuh manusia dewasa adalah...",
+          "option_a": "Hati",
+          "option_b": "Paru-paru",
+          "option_c": "Usus halus",
+          "option_d": "Kulit",
+          "explanation": "Kulit mencakup luas sekitar 1,5 hingga 2 meter persegi pada orang dewasa dan melindungi tubuh dari patogen."
+        },
+        "en": {
+          "question_text": "What is the largest organ of the adult human body?",
+          "option_a": "Liver",
+          "option_b": "Lungs",
+          "option_c": "Small intestine",
+          "option_d": "Skin",
+          "explanation": "The skin spans roughly 1.5 to 2 square meters in adults and serves as the primary barrier against pathogens."
+        }
+      }
+    },
+    {
+      "uuid": "11111111-1111-4111-8111-000000000009",
+      "level": 5,
+      "category": "Science",
+      "correct_option": "C",
+      "source": "MANUAL",
+      "is_active": true,
+      "translations": {
+        "id": {
+          "question_text": "Unsur kimia manakah yang memiliki simbol 'W' pada tabel periodik?",
+          "option_a": "Wolframit",
+          "option_b": "Bismut",
+          "option_c": "Tungsten",
+          "option_d": "Zirkonium",
+          "explanation": "Simbol 'W' berasal dari nama lama tungsten, yaitu wolfram, yang diambil dari mineral wolframit."
+        },
+        "en": {
+          "question_text": "Which chemical element has the symbol 'W' on the periodic table?",
+          "option_a": "Wolframite",
+          "option_b": "Bismuth",
+          "option_c": "Tungsten",
+          "option_d": "Zirconium",
+          "explanation": "The symbol 'W' comes from tungsten's alternative name, wolfram, derived from the mineral wolframite."
+        }
+      }
+    },
+    {
+      "uuid": "11111111-1111-4111-8111-000000000010",
+      "level": 5,
+      "category": "Culture",
+      "correct_option": "A",
+      "source": "MANUAL",
+      "is_active": true,
+      "translations": {
+        "id": {
+          "question_text": "Siapakah penulis novel distopia klasik '1984' dan 'Animal Farm'?",
+          "option_a": "George Orwell",
+          "option_b": "Aldous Huxley",
+          "option_c": "Ray Bradbury",
+          "option_d": "H.G. Wells",
+          "explanation": "George Orwell (nama pena Eric Arthur Blair) menerbitkan 'Animal Farm' pada 1945 dan '1984' pada 1949."
+        },
+        "en": {
+          "question_text": "Who authored the classic dystopian novels '1984' and 'Animal Farm'?",
+          "option_a": "George Orwell",
+          "option_b": "Aldous Huxley",
+          "option_c": "Ray Bradbury",
+          "option_d": "H.G. Wells",
+          "explanation": "George Orwell, the pen name of Eric Arthur Blair, published 'Animal Farm' in 1945 and '1984' in 1949."
+        }
+      }
+    },
+    {
+      "uuid": "11111111-1111-4111-8111-000000000011",
+      "level": 6,
+      "category": "Science",
+      "correct_option": "B",
+      "source": "MANUAL",
+      "is_active": true,
+      "translations": {
+        "id": {
+          "question_text": "Planet manakah di Tata Surya yang memiliki jumlah satelit alami terbanyak?",
+          "option_a": "Jupiter",
+          "option_b": "Saturnus",
+          "option_c": "Uranus",
+          "option_d": "Neptunus",
+          "explanation": "Saturnus memiliki lebih dari 140 satelit alami yang terkonfirmasi, melampaui jumlah satelit Jupiter."
+        },
+        "en": {
+          "question_text": "Which planet in our Solar System has the highest number of confirmed moons?",
+          "option_a": "Jupiter",
+          "option_b": "Saturn",
+          "option_c": "Uranus",
+          "option_d": "Neptune",
+          "explanation": "Saturn holds the record with over 140 confirmed natural moons, surpassing Jupiter."
+        }
+      }
+    },
+    {
+      "uuid": "11111111-1111-4111-8111-000000000012",
+      "level": 6,
+      "category": "History",
+      "correct_option": "D",
+      "source": "MANUAL",
+      "is_active": true,
+      "translations": {
+        "id": {
+          "question_text": "Peradaban kuno manakah yang membangun situs benteng pegunungan Machu Picchu?",
+          "option_a": "Aztec",
+          "option_b": "Maya",
+          "option_c": "Olmec",
+          "option_d": "Inca",
+          "explanation": "Machu Picchu dibangun pada abad ke-15 di pegunungan Andes Peru oleh Kekaisaran Inca di bawah Kaisar Pachacuti."
+        },
+        "en": {
+          "question_text": "Which ancient civilization built the mountaintop citadel of Machu Picchu?",
+          "option_a": "Aztec",
+          "option_b": "Maya",
+          "option_c": "Olmec",
+          "option_d": "Inca",
+          "explanation": "Machu Picchu was constructed in the 15th century in the Peruvian Andes by the Inca Empire under Pachacuti."
+        }
+      }
+    },
+    {
+      "uuid": "11111111-1111-4111-8111-000000000013",
+      "level": 7,
+      "category": "Technology",
+      "correct_option": "A",
+      "source": "MANUAL",
+      "is_active": true,
+      "translations": {
+        "id": {
+          "question_text": "Ilmuwan komputer asal Swiss manakah yang merancang bahasa pemrograman Pascal pada tahun 1970?",
+          "option_a": "Niklaus Wirth",
+          "option_b": "Dennis Ritchie",
+          "option_c": "Bjarne Stroustrup",
+          "option_d": "Anders Hejlsberg",
+          "explanation": "Niklaus Wirth merancang Pascal untuk mendorong pemrograman terstruktur dan menerima Turing Award pada 1984."
+        },
+        "en": {
+          "question_text": "Which Swiss computer scientist designed the Pascal programming language in 1970?",
+          "option_a": "Niklaus Wirth",
+          "option_b": "Dennis Ritchie",
+          "option_c": "Bjarne Stroustrup",
+          "option_d": "Anders Hejlsberg",
+          "explanation": "Niklaus Wirth created Pascal to encourage structured programming and won the 1984 Turing Award."
+        }
+      }
+    },
+    {
+      "uuid": "11111111-1111-4111-8111-000000000014",
+      "level": 7,
+      "category": "Geography",
+      "correct_option": "C",
+      "source": "MANUAL",
+      "is_active": true,
+      "translations": {
+        "id": {
+          "question_text": "Selat sempit manakah yang memisahkan benua Asia dan Amerika Utara?",
+          "option_a": "Selat Gibraltar",
+          "option_b": "Selat Bosporus",
+          "option_c": "Selat Bering",
+          "option_d": "Selat Hormuz",
+          "explanation": "Selat Bering memisahkan Tanjung Dezhnev di Rusia dan Tanjung Prince of Wales di Alaska dengan jarak sekitar 82 km."
+        },
+        "en": {
+          "question_text": "Which narrow strait separates the continents of Asia and North America?",
+          "option_a": "Strait of Gibraltar",
+          "option_b": "Bosporus Strait",
+          "option_c": "Bering Strait",
+          "option_d": "Strait of Hormuz",
+          "explanation": "The Bering Strait separates Russia's Cape Dezhnev from Alaska's Cape Prince of Wales by about 82 km."
+        }
+      }
+    },
+    {
+      "uuid": "11111111-1111-4111-8111-000000000015",
+      "level": 8,
+      "category": "Science",
+      "correct_option": "B",
+      "source": "MANUAL",
+      "is_active": true,
+      "translations": {
+        "id": {
+          "question_text": "Partikel subatomik tanpa muatan listrik apakah yang ditemukan oleh James Chadwick pada tahun 1932?",
+          "option_a": "Positron",
+          "option_b": "Neutron",
+          "option_c": "Muon",
+          "option_d": "Neutrino",
+          "explanation": "Penemuan neutron oleh James Chadwick melengkapi model inti atom dan memberinya Hadiah Nobel Fisika 1935."
+        },
+        "en": {
+          "question_text": "Which electrically neutral subatomic particle was discovered by James Chadwick in 1932?",
+          "option_a": "Positron",
+          "option_b": "Neutron",
+          "option_c": "Muon",
+          "option_d": "Neutrino",
+          "explanation": "James Chadwick's discovery of the neutron completed the atomic nucleus model and earned him the 1935 Nobel Prize."
+        }
+      }
+    },
+    {
+      "uuid": "11111111-1111-4111-8111-000000000016",
+      "level": 8,
+      "category": "Culture",
+      "correct_option": "D",
+      "source": "MANUAL",
+      "is_active": true,
+      "translations": {
+        "id": {
+          "question_text": "Komponis era Barok asal Italia manakah yang menggubah mahakarya konserto biola 'The Four Seasons'?",
+          "option_a": "Arcangelo Corelli",
+          "option_b": "Tomaso Albinoni",
+          "option_c": "Domenico Scarlatti",
+          "option_d": "Antonio Vivaldi",
+          "explanation": "Antonio Vivaldi menggubah 'Le quattro stagioni' (The Four Seasons) sekitar tahun 1718–1720 di Venesia."
+        },
+        "en": {
+          "question_text": "Which Italian Baroque composer wrote the violin concerto masterpiece 'The Four Seasons'?",
+          "option_a": "Arcangelo Corelli",
+          "option_b": "Tomaso Albinoni",
+          "option_c": "Domenico Scarlatti",
+          "option_d": "Antonio Vivaldi",
+          "explanation": "Antonio Vivaldi composed 'Le quattro stagioni' (The Four Seasons) around 1718–1720 in Venice."
+        }
+      }
+    },
+    {
+      "uuid": "11111111-1111-4111-8111-000000000017",
+      "level": 9,
+      "category": "History",
+      "correct_option": "A",
+      "source": "MANUAL",
+      "is_active": true,
+      "translations": {
+        "id": {
+          "question_text": "Perjanjian damai tahun 1648 manakah yang mengakhiri Perang Tiga Puluh Tahun di Eropa?",
+          "option_a": "Perdamaian Westphalia",
+          "option_b": "Perjanjian Utrecht",
+          "option_c": "Kongres Wina",
+          "option_d": "Perjanjian Versailles",
+          "explanation": "Perdamaian Westphalia (1648) meletakkan dasar konsep kedaulatan negara modern dalam hukum internasional."
+        },
+        "en": {
+          "question_text": "Which 1648 peace settlement ended the Thirty Years' War in Europe?",
+          "option_a": "Peace of Westphalia",
+          "option_b": "Treaty of Utrecht",
+          "option_c": "Congress of Vienna",
+          "option_d": "Treaty of Versailles",
+          "explanation": "The Peace of Westphalia (1648) established foundational principles of modern state sovereignty."
+        }
+      }
+    },
+    {
+      "uuid": "11111111-1111-4111-8111-000000000018",
+      "level": 9,
+      "category": "Science",
+      "correct_option": "C",
+      "source": "MANUAL",
+      "is_active": true,
+      "translations": {
+        "id": {
+          "question_text": "Fenomena pembelokan cahaya dari galaksi jauh akibat medan gravitasi benda masif disebut...",
+          "option_a": "Hamburan Rayleigh",
+          "option_b": "Pergeseran merah Doppler",
+          "option_c": "Pelensaan gravitasi",
+          "option_d": "Difraksi Fraunhofer",
+          "explanation": "Pelensaan gravitasi diprediksi oleh teori relativitas umum Einstein dan membantu astronom memetakan materi gelap."
+        },
+        "en": {
+          "question_text": "The bending of light from a distant galaxy by the gravity of a massive object is known as...",
+          "option_a": "Rayleigh scattering",
+          "option_b": "Doppler redshift",
+          "option_c": "Gravitational lensing",
+          "option_d": "Fraunhofer diffraction",
+          "explanation": "Predicted by Einstein's general relativity, gravitational lensing allows astronomers to study dark matter."
+        }
+      }
+    },
+    {
+      "uuid": "11111111-1111-4111-8111-000000000019",
+      "level": 10,
+      "category": "Science",
+      "correct_option": "B",
+      "source": "MANUAL",
+      "is_active": true,
+      "translations": {
+        "id": {
+          "question_text": "Unsur kimia sintetis pertama yang berhasil diproduksi secara buatan pada tahun 1937 adalah...",
+          "option_a": "Prometium",
+          "option_b": "Teknesium",
+          "option_c": "Neptunium",
+          "option_d": "Fransium",
+          "explanation": "Teknesium (nomor atom 43) ditemukan oleh Carlo Perrier dan Emilio Segrè melalui penembakan molibdenum dengan deuteron."
+        },
+        "en": {
+          "question_text": "What was the first predominantly synthetic chemical element produced artificially in 1937?",
+          "option_a": "Promethium",
+          "option_b": "Technetium",
+          "option_c": "Neptunium",
+          "option_d": "Francium",
+          "explanation": "Technetium (atomic number 43) was isolated by Carlo Perrier and Emilio Segrè from deuteron-bombarded molybdenum."
+        }
+      }
+    },
+    {
+      "uuid": "11111111-1111-4111-8111-000000000020",
+      "level": 10,
+      "category": "General",
+      "correct_option": "D",
+      "source": "MANUAL",
+      "is_active": true,
+      "translations": {
+        "id": {
+          "question_text": "Masalah Hadiah Milenium manakah yang berhasil dibuktikan oleh matematikawan Grigori Perelman pada tahun 2003?",
+          "option_a": "Hipotesis Riemann",
+          "option_b": "P versus NP",
+          "option_c": "Konjektur Hodge",
+          "option_d": "Konjektur Poincaré",
+          "explanation": "Grigori Perelman membuktikan Konjektur Poincaré menggunakan aliran Ricci, namun ia menolak Hadiah Milenium maupun Medali Fields."
+        },
+        "en": {
+          "question_text": "Which Millennium Prize Problem was solved by mathematician Grigori Perelman in 2003?",
+          "option_a": "Riemann hypothesis",
+          "option_b": "P versus NP",
+          "option_c": "Hodge conjecture",
+          "option_d": "Poincaré conjecture",
+          "explanation": "Grigori Perelman proved the Poincaré conjecture using Ricci flow, famously declining both the Fields Medal and the $1M prize."
+        }
+      }
+    }
+  ]
+}
+
